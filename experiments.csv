@@ -1,5 +1,9 @@
 ID,Yogunluk,Filtre,Segmentasyon,Morfoloji,Parametreler,MAE,RMSE,Bias,Sure_s
-E01,Orijinal,-,Otsu,-,min_area=50,4.1,5.9076,-2.5,0.0232
-E02,Contrast Stretching,-,Otsu,-,"p1-p99, min_area=50",2.9,3.5071,-2.9,0.0466
-E03,Histogram Equalization,-,Otsu,-,min_area=50,493.5,511.2415,493.5,0.0369
-E04,CLAHE,-,Otsu,-,"clip=2.0, tile=8x8, min_area=50",2.9,3.1464,-2.9,0.0254
+E01,Orijinal,-,Otsu,-,min_area=50,4.1,5.9076,-2.5,0.0378
+E02,Contrast Stretching,-,Otsu,-,"p1-p99, min_area=50",2.9,3.5071,-2.9,0.0554
+E03,Histogram Equalization,-,Otsu,-,min_area=50,493.5,511.2415,493.5,0.0622
+E04,CLAHE,-,Otsu,-,"clip=2.0, tile=8x8, min_area=50",2.9,3.1464,-2.9,0.0251
+E05,CLAHE,Gaussian 3x3,Otsu,-,"clip=2.0, tile=8x8, min_area=50",3.4,3.7417,-3.4,0.0325
+E06,CLAHE,Gaussian 5x5,Otsu,-,"clip=2.0, tile=8x8, min_area=50",3.5,3.7815,-3.5,0.0287
+E07,CLAHE,Median 5x5,Otsu,-,"clip=2.0, tile=8x8, min_area=50",3.3,3.6469,-2.9,0.0322
+E08,CLAHE,Sharpening Laplacian 3x3,Otsu,-,"clip=2.0, tile=8x8, min_area=50",4.5,5.7359,4.1,0.0275
