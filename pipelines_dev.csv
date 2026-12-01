@@ -1,4 +1,4 @@
 Pipeline,Adimlar,Parametreler,MAE,RMSE,Bias,Sure_s,MAE_x0.5,RMSE_x0.5,Bias_x0.5
-A,CLAHE -> Otsu -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, min_area=50, min_distance=20",3.3,3.5637,-3.3,0.2963,3.3,3.7815,-3.3
-B,CLAHE -> Adaptive (Gaussian) -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, block=201, C=-10, min_area=50, min_distance=20",0.6,0.8944,0.2,0.2782,1.9,2.3452,-1.1
-C,CLAHE -> K-means -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, k=3, min_area=50, min_distance=20",2.5,2.9155,-2.5,0.4667,2.6,3.3466,-1.2
+A,CLAHE -> Otsu -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, min_area=50, min_distance=20",3.3,3.5637,-3.3,0.2566,3.3,3.7815,-3.3
+B,CLAHE -> Adaptive (Gaussian) -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, block=201, C=-10, min_area=50, min_distance=20",0.6,0.8944,0.2,0.3159,1.9,2.3452,-1.1
+C,CLAHE -> K-means -> delik doldurma -> DT + Watershed,"clip=2.0, tile=8x8, k=3, min_area=50, min_distance=20",2.5,2.9155,-2.5,0.4603,2.6,3.3466,-1.2
