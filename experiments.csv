@@ -1,0 +1,5 @@
+ID,Yogunluk,Filtre,Segmentasyon,Morfoloji,Parametreler,MAE,RMSE,Bias,Sure_s
+E01,Orijinal,-,Otsu,-,min_area=50,4.1,5.9076,-2.5,0.0223
+E02,Contrast Stretching,-,Otsu,-,"p1-p99, min_area=50",2.9,3.5071,-2.9,0.0429
+E03,Histogram Equalization,-,Otsu,-,min_area=50,493.5,511.2415,493.5,0.0373
+E04,CLAHE,-,Otsu,-,"clip=2.0, tile=8x8, min_area=50",2.9,3.1464,-2.9,0.0237
