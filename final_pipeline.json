@@ -1,0 +1,47 @@
+{
+  "pipeline": "B",
+  "steps": [
+    "CLAHE",
+    "Adaptive (Gaussian)",
+    "delik doldurma",
+    "min_area",
+    "DT + Watershed",
+    "min_area (sayim)"
+  ],
+  "clahe": {
+    "clipLimit": 2.0,
+    "tileGridSize": [
+      8,
+      8
+    ]
+  },
+  "threshold": {
+    "method": "adaptive_gaussian",
+    "blockSize": 201,
+    "C": -10
+  },
+  "fill_holes": true,
+  "min_area": 50,
+  "label_connectivity": 8,
+  "watershed": {
+    "distance": "euclidean",
+    "marker": "peak_local_max",
+    "min_distance": 20,
+    "exclude_border": false
+  },
+  "count_rule": "watershed sonrasi alani >= 50 piksel olan etiketler",
+  "baseline": {
+    "steps": [
+      "Otsu",
+      "CCL (8-komsuluk)",
+      "min_area"
+    ],
+    "min_area": 50
+  },
+  "selection": {
+    "rule": "min val MAE, sonra RMSE, sure, karmasiklik",
+    "val_MAE": 2.4,
+    "val_RMSE": 2.6077
+  },
+  "seed": 14927
+}
